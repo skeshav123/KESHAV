@@ -1,0 +1,651 @@
+:host {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+}
+.column-layout {
+  display: flex;
+  flex-direction: column;
+}
+.placeholder-video-studio {
+  background-color: var(--ig-surface-900);
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 0;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout {
+  display: flex;
+}
+.page-frame {
+  justify-content: center;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 0;
+  position: relative;
+  padding: 48px 32px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-shrink: 0;
+}
+.page-shell-container {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 24px;
+  position: relative;
+  width: 100%;
+  min-width: 100%;
+  max-width: 1280px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.studio-header-and-engine-status {
+  background-color: var(--ig-surface-800);
+  border-color: var(--ig-surface-700);
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 12px;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 20px;
+  position: relative;
+  padding: 24px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.header-main-bar {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  align-content: center;
+  gap: 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.identity-block {
+  justify-content: flex-start;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 6px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-basis: 320px;
+}
+.brand-and-badge {
+  justify-content: flex-start;
+  align-items: center;
+  align-content: center;
+  gap: 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.header-action-controls {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  align-content: center;
+  gap: 12px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.credit-and-rate-kpi-row {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.available-credits-card {
+  --background: var(--ig-surface-700);
+  --outline-color: var(--ig-surface-600);
+  min-width: 260px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.column-layout_1 {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 6px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+}
+.row-layout_1 {
+  justify-content: flex-start;
+  align-items: center;
+  align-content: center;
+  gap: 6px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.video-generation-configurator {
+  background-color: var(--ig-surface-800);
+  border-color: var(--ig-surface-700);
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 12px;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 24px;
+  position: relative;
+  padding: 24px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.configurator-title-row {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  align-content: center;
+  gap: 12px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.title-block {
+  justify-content: flex-start;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 4px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+}
+.preset-actions {
+  justify-content: flex-end;
+  align-items: center;
+  align-content: center;
+  gap: 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.configurator-two-column-split {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 24px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-shrink: 0;
+}
+.inputs-form-column {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  min-width: 340px;
+  flex-grow: 3;
+  flex-basis: 0;
+}
+.mode-and-duration-row {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.audio-and-quality-row {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  align-content: center;
+  gap: 16px;
+  position: relative;
+  padding: 8px 0;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.voiceover-and-resolution-row {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  align-content: center;
+  gap: 12px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+}
+.pre-flight-summary-column {
+  background-color: var(--ig-surface-700);
+  border-color: var(--ig-surface-600);
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 8px;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  padding: 16px;
+  min-width: 320px;
+  flex-grow: 2;
+  flex-basis: 0;
+}
+.summary-fields-list {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 10px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-shrink: 0;
+}
+.summary-row-mode {
+  justify-content: space-between;
+  align-items: center;
+  align-content: center;
+  gap: 4px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.summary-prompt-preview {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 4px;
+  position: relative;
+  padding: 8px 0;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.credit-calculation-box {
+  background-color: var(--ig-surface-800);
+  border-color: var(--ig-surface-600);
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 6px;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 4px;
+  position: relative;
+  padding: 12px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.progress-bar-container {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.stages-real-time-list {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-shrink: 0;
+}
+.stage-1 {
+  background-color: var(--ig-surface-700);
+  border-radius: 6px;
+  justify-content: space-between;
+  align-items: center;
+  align-content: center;
+  gap: 8px;
+  position: relative;
+  padding: 6px 12px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_2 {
+  justify-content: flex-start;
+  align-items: center;
+  align-content: center;
+  gap: 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+}
+.stage-7 {
+  background-color: var(--ig-surface-700);
+  border-color: var(--ig-primary-500);
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 6px;
+  justify-content: space-between;
+  align-items: center;
+  align-content: center;
+  gap: 8px;
+  position: relative;
+  padding: 6px 12px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_3 {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  align-content: center;
+  gap: 6px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.storyboard-action-buttons {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  align-content: center;
+  gap: 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.active-generation-jobs-queue {
+  background-color: var(--ig-surface-800);
+  border-color: var(--ig-surface-700);
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 12px;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  padding: 24px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.column-layout_2 {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  padding: 12px 0;
+  min-width: 50px;
+  min-height: 50px;
+}
+.column-layout_3 {
+  background-color: var(--ig-surface-700);
+  border-color: var(--ig-surface-600);
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 6px;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 8px;
+  position: relative;
+  padding: 12px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.column-layout_4 {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 12px;
+  position: relative;
+  padding: 12px 0;
+  min-width: 50px;
+  min-height: 50px;
+}
+.gpu-cluster-telemetry-banner {
+  height: max-content;
+  min-width: min-content;
+  flex-shrink: 0;
+}
+.v-34-engine {
+  width: max-content;
+  height: max-content;
+}
+.true {
+  --fill-color-default: var(--ig-primary-500);
+  --track-color: var(--ig-surface-700);
+  width: 100%;
+  height: max-content;
+  min-width: 75px;
+  min-height: null;
+  max-width: 100%;
+}
+.confirm-video-generation-dialog {
+  position: absolute;
+}
+.generation-dispatch-notification {
+  height: max-content;
+  min-width: 344px;
+}
+.icon {
+  --size: 24px;
+  font-size: 24px;
+  width: 24px;
+  height: 24px;
+  color: var(--ig-success-500);
+}
+.content {
+  color: var(--ig-gray-900);
+  height: max-content;
+  min-width: min-content;
+}
+.text {
+  color: var(--ig-gray-700);
+  height: max-content;
+  min-width: min-content;
+}
+.icon_1 {
+  color: var(--ig-primary-400);
+}
+.icon_2 {
+  color: var(--ig-primary-500-contrast);
+}
+.studio-director-hero-image {
+  object-fit: cover;
+  border-radius: 8px;
+  width: 100%;
+  height: 220px;
+  min-width: 100%;
+  min-height: 220px;
+  max-width: 100%;
+  max-height: 220px;
+  flex-shrink: 0;
+}
+.icon_3 {
+  --size: 18px;
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+  color: var(--ig-success-500);
+}
+.zero-duplicate-deductions-guarantee {
+  color: var(--ig-success-500);
+  height: max-content;
+  min-width: min-content;
+}
+.text_1 {
+  color: var(--ig-gray-800);
+  height: max-content;
+  min-width: min-content;
+}
+.text_2 {
+  color: var(--ig-primary-400);
+  height: max-content;
+  min-width: min-content;
+}
+.text_3 {
+  color: var(--ig-info-500);
+  height: max-content;
+  min-width: min-content;
+}
+.content_1 {
+  color: var(--ig-primary-500);
+  height: max-content;
+  min-width: min-content;
+}
+.stage-71-1-synchronizing-audio {
+  --ig-size: var(--ig-size-medium);
+  width: max-content;
+  height: max-content;
+}
+.icon_4 {
+  --size: 18px;
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+  color: var(--ig-primary-500);
+}
+.icon_5 {
+  --size: 18px;
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+  color: var(--ig-gray-500);
+}
+.camera-dolly-reverse {
+  --ig-size: var(--ig-size-small);
+  width: max-content;
+  height: max-content;
+}
+.icon_6 {
+  --size: 18px;
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+}
+.text_4 {
+  color: var(--ig-info-400);
+  height: max-content;
+  min-width: min-content;
+}
+.acknowledge {
+  --foreground: var(--ig-gray-700);
+  --ig-size: var(--ig-size-small);
+  height: max-content;
+}
+.cluster-status {
+  --foreground: var(--ig-primary-400);
+  --border-color: var(--ig-surface-700);
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+  flex-shrink: 0;
+}
+.view-my-projects {
+  --foreground: var(--ig-primary-500-contrast);
+  --background: var(--ig-primary-500);
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+  flex-shrink: 0;
+}
+.user-input {
+  height: max-content;
+  min-width: min-content;
+}
+.generation-mode-select {
+  min-width: 240px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.generate-subtitles-switch {
+  width: max-content;
+  height: max-content;
+}
+.voiceover-option-select {
+  min-width: 180px;
+  flex-shrink: 0;
+}
+.target-resolution-select {
+  min-width: 160px;
+  flex-shrink: 0;
+}
+.generate-video {
+  --foreground: var(--ig-primary-500-contrast);
+  --background: var(--ig-primary-500);
+  --ig-size: var(--ig-size-large);
+  height: max-content;
+}
+.preview-audio-track {
+  --foreground: var(--ig-primary-400);
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+  flex-shrink: 0;
+}
+.regenerate-clip {
+  --foreground: var(--ig-primary-400);
+  --border-color: var(--ig-surface-600);
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+  flex-shrink: 0;
+}
+.cancel {
+  --foreground: var(--ig-gray-700);
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+}
+.confirm-queue-video {
+  --foreground: var(--ig-primary-500-contrast);
+  --background: var(--ig-primary-500);
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+}
+.generation-jobs-data-table {
+  width: 100%;
+  min-width: 100%;
+  min-height: 380px;
+  max-width: 100%;
+  flex-grow: 1;
+  flex-basis: 0;
+}

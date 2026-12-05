@@ -1,0 +1,778 @@
+<div class="column-layout placeholder-video-studio">
+  <div class="row-layout page-frame">
+    <div class="column-layout page-shell-container">
+      <div class="column-layout studio-header-and-engine-status">
+        <igx-banner #gPUClusterTelemetryBanner class="gpu-cluster-telemetry-banner">
+          <p>
+            CINENOVA Cloud Engine: 8 GPU clusters online. Provider response latency 24ms. Multi-scene stitching and audio synchronization active.
+          </p>
+          <igx-banner-actions>
+            <button igxButton="flat" type="button" (click)="gPUClusterTelemetryBanner.toggle()" class="acknowledge">
+              Acknowledge
+            </button>
+          </igx-banner-actions>
+          <igx-icon class="icon">
+            cloud_done
+          </igx-icon>
+        </igx-banner>
+        <div class="row-layout header-main-bar">
+          <div class="column-layout identity-block">
+            <div class="row-layout brand-and-badge">
+              <h3 class="content">
+                CINENOVA AI VIDEO STUDIO
+              </h3>
+              <igx-badge value="v3.4 Engine" class="v-34-engine"></igx-badge>
+              <igx-badge type="success" value="Cluster Online" class="v-34-engine"></igx-badge>
+            </div>
+            <p class="text">
+              Create Beyond Imagination. Real-time prompt-to-MP4 video synthesis with autonomous multi-scene orchestration.
+            </p>
+          </div>
+          <div class="row-layout header-action-controls">
+            <button igxButton="outlined" type="button" (click)="gPUClusterTelemetryBanner.toggle()" class="cluster-status">
+              <igx-icon class="icon_1">
+                dns
+              </igx-icon>
+              <span>Cluster Status</span>
+            </button>
+            <button igxButton="contained" type="button" [routerLink]="[`/my-videos`]" class="view-my-projects">
+              <igx-icon class="icon_2">
+                video_library
+              </igx-icon>
+              <span>View My Projects</span>
+            </button>
+          </div>
+        </div>
+        <img src="/assets/futuristic-cinematic-ai-camera-25ce94e81f36.png" alt="" class="studio-director-hero-image" />
+        <div class="row-layout credit-and-rate-kpi-row">
+          <igx-card class="available-credits-card">
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                3,200 Credits
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Available Pro Plan Balance
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_1">
+                <p class="ig-typography__body-2 text">
+                  Renews on Oct 28 • Reserved on start, deducted only upon final validated MP4.
+                </p>
+                <div class="row-layout row-layout_1">
+                  <igx-icon class="icon_3">
+                    verified_user
+                  </igx-icon>
+                  <p class="ig-typography__caption zero-duplicate-deductions-guarantee">
+                    Zero duplicate deductions guarantee
+                  </p>
+                </div>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="available-credits-card">
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                50 Credits / Min
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Standard Video Generation Rate
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_1">
+                <p class="ig-typography__body-2 text_1">
+                  Formula: Ceiling(Duration in Seconds × 50 ÷ 60)
+                </p>
+                <p class="ig-typography__caption text_2">
+                  10s = 9 cr • 30s = 25 cr • 60s = 50 cr • 120s = 100 cr
+                </p>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="available-credits-card">
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                11 Stages
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Autonomous Multi-Scene Pipeline
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_1">
+                <p class="ig-typography__body-2 text_1">
+                  Prompt deconstruction, storyboard sequencing, voiceover sync, and MP4 encode.
+                </p>
+                <p class="ig-typography__caption text_3">
+                  Auto scene-retry enabled on provider failure
+                </p>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+        </div>
+      </div>
+      <div class="column-layout video-generation-configurator">
+        <div class="row-layout configurator-title-row">
+          <div class="column-layout title-block">
+            <h5 class="content">
+              Video Generation Configurator
+            </h5>
+            <p class="ig-typography__body-2 text">
+              Configure script, generation workflow mode, target duration, visual aesthetic, and audio synchronization.
+            </p>
+          </div>
+          <div class="row-layout preset-actions">
+            <button igxButton="outlined" type="button" (click)="clickResetConfig()" class="cluster-status">
+              <igx-icon class="icon_1">
+                refresh
+              </igx-icon>
+              <span>Reset Config</span>
+            </button>
+          </div>
+        </div>
+        <div class="row-layout configurator-two-column-split">
+          <div class="column-layout inputs-form-column">
+            <igx-input-group type="border" class="user-input">
+              <label igxLabel>Script or Prompt</label>
+              <textarea placeholder="Describe the scenes, cinematic lighting, narrative pace, camera motion, and action sequences..." [(ngModel)]="generationPrompt" required="true" igxInput></textarea>
+              <igx-hint>CINENOVA deconstructs detailed prompts into sequenced storyboards with matched voiceovers.</igx-hint>
+            </igx-input-group>
+            <div class="row-layout mode-and-duration-row">
+              <igx-select type="border" [(ngModel)]="generationMode" class="generation-mode-select">
+                <igx-select-item value="Text to Video">
+                  Text to Video
+                </igx-select-item>
+                <igx-select-item value="Image to Video">
+                  Image to Video
+                </igx-select-item>
+                <igx-select-item value="Script to Video">
+                  Script to Video
+                </igx-select-item>
+                <igx-select-item value="Story to Video">
+                  Story to Video
+                </igx-select-item>
+                <igx-select-item value="Cinematic Video">
+                  Cinematic Video
+                </igx-select-item>
+                <igx-select-item value="Realistic Video">
+                  Realistic Video
+                </igx-select-item>
+                <igx-select-item value="3D Animation Video">
+                  3D Animation Video
+                </igx-select-item>
+                <igx-select-item value="Cartoon Video">
+                  Cartoon Video
+                </igx-select-item>
+                <igx-select-item value="Anime Video">
+                  Anime Video
+                </igx-select-item>
+                <igx-select-item value="Documentary Video">
+                  Documentary Video
+                </igx-select-item>
+                <igx-select-item value="Educational Video">
+                  Educational Video
+                </igx-select-item>
+                <igx-select-item value="YouTube Video">
+                  YouTube Video
+                </igx-select-item>
+                <igx-select-item value="Instagram Reels">
+                  Instagram Reels
+                </igx-select-item>
+                <igx-select-item value="Advertisement Video">
+                  Advertisement Video
+                </igx-select-item>
+                <igx-select-item value="Promotional Video">
+                  Promotional Video
+                </igx-select-item>
+                <igx-select-item value="Short Film">
+                  Short Film
+                </igx-select-item>
+                <igx-select-item value="Mythological Video">
+                  Mythological Video
+                </igx-select-item>
+                <igx-select-item value="Historical Video">
+                  Historical Video
+                </igx-select-item>
+                <igx-select-item value="Music Video">
+                  Music Video
+                </igx-select-item>
+                <igx-select-item value="Social Media Video">
+                  Social Media Video
+                </igx-select-item>
+                <label igxLabel>Generation Mode</label>
+              </igx-select>
+              <igx-select type="border" [(ngModel)]="selectedDuration" class="generation-mode-select">
+                <igx-select-item value="10 Seconds">
+                  10 Seconds
+                </igx-select-item>
+                <igx-select-item value="20 Seconds">
+                  20 Seconds
+                </igx-select-item>
+                <igx-select-item value="30 Seconds">
+                  30 Seconds
+                </igx-select-item>
+                <igx-select-item value="1 Minute">
+                  1 Minute
+                </igx-select-item>
+                <igx-select-item value="2 Minutes">
+                  2 Minutes
+                </igx-select-item>
+                <igx-select-item value="3 Minutes">
+                  3 Minutes
+                </igx-select-item>
+                <igx-select-item value="5 Minutes">
+                  5 Minutes
+                </igx-select-item>
+                <igx-select-item value="10 Minutes">
+                  10 Minutes
+                </igx-select-item>
+                <igx-select-item value="Custom Duration">
+                  Custom Duration
+                </igx-select-item>
+                <label igxLabel>Duration (Seconds)</label>
+              </igx-select>
+            </div>
+            <div class="row-layout mode-and-duration-row">
+              <igx-select type="border" [(ngModel)]="visualStyle" class="generation-mode-select">
+                <igx-select-item value="Cinematic">
+                  Cinematic
+                </igx-select-item>
+                <igx-select-item value="Realistic">
+                  Realistic
+                </igx-select-item>
+                <igx-select-item value="Ultra Realistic">
+                  Ultra Realistic
+                </igx-select-item>
+                <igx-select-item value="3D">
+                  3D
+                </igx-select-item>
+                <igx-select-item value="Cartoon">
+                  Cartoon
+                </igx-select-item>
+                <igx-select-item value="Anime">
+                  Anime
+                </igx-select-item>
+                <igx-select-item value="Professional">
+                  Professional
+                </igx-select-item>
+                <igx-select-item value="Documentary">
+                  Documentary
+                </igx-select-item>
+                <igx-select-item value="Fantasy">
+                  Fantasy
+                </igx-select-item>
+                <igx-select-item value="Historical">
+                  Historical
+                </igx-select-item>
+                <label igxLabel>Visual Style</label>
+              </igx-select>
+              <igx-select type="border" [(ngModel)]="targetAspectRatio" class="generation-mode-select">
+                <igx-select-item value="16:9 Landscape">
+                  16:9 Landscape
+                </igx-select-item>
+                <igx-select-item value="9:16 Portrait">
+                  9:16 Portrait
+                </igx-select-item>
+                <igx-select-item value="1:1 Square">
+                  1:1 Square
+                </igx-select-item>
+                <igx-select-item value="4:5 Social Media">
+                  4:5 Social Media
+                </igx-select-item>
+                <label igxLabel>Aspect Ratio</label>
+              </igx-select>
+            </div>
+            <div class="row-layout audio-and-quality-row">
+              <igx-switch [(ngModel)]="enableSubtitles" class="generate-subtitles-switch">
+                Generate Subtitles
+              </igx-switch>
+              <div class="row-layout voiceover-and-resolution-row">
+                <igx-select type="border" [(ngModel)]="value" class="voiceover-option-select">
+                  <igx-select-item value="Female Voice (English)">
+                    Female Voice (English)
+                  </igx-select-item>
+                  <igx-select-item value="Male Voice (English)">
+                    Male Voice (English)
+                  </igx-select-item>
+                  <igx-select-item value="Female Voice (Hindi)">
+                    Female Voice (Hindi)
+                  </igx-select-item>
+                  <igx-select-item value="Male Voice (Hindi)">
+                    Male Voice (Hindi)
+                  </igx-select-item>
+                  <igx-select-item value="No Voiceover">
+                    No Voiceover
+                  </igx-select-item>
+                  <label igxLabel>Voiceover Audio</label>
+                </igx-select>
+                <igx-select type="border" [(ngModel)]="value1" class="target-resolution-select">
+                  <igx-select-item value="720p HD">
+                    720p HD
+                  </igx-select-item>
+                  <igx-select-item value="1080p Full HD">
+                    1080p Full HD
+                  </igx-select-item>
+                  <igx-select-item value="2K">
+                    2K
+                  </igx-select-item>
+                  <igx-select-item value="4K">
+                    4K
+                  </igx-select-item>
+                  <label igxLabel>Render Resolution</label>
+                </igx-select>
+              </div>
+            </div>
+          </div>
+          <div class="column-layout pre-flight-summary-column">
+            <h6 class="content">
+              Pre-Flight Dispatch Summary
+            </h6>
+            <p class="ig-typography__caption text">
+              Review generation settings and credit calculation before queuing render job.
+            </p>
+            <div class="column-layout summary-fields-list">
+              <div class="row-layout summary-row-mode">
+                <p class="ig-typography__body-2 text">
+                  Workflow Mode:
+                </p>
+                <p class="content_1">
+                  {{ generationMode }}
+                </p>
+              </div>
+              <div class="row-layout summary-row-mode">
+                <p class="ig-typography__body-2 text">
+                  Visual Aesthetic:
+                </p>
+                <p class="content">
+                  {{ visualStyle }}
+                </p>
+              </div>
+              <div class="row-layout summary-row-mode">
+                <p class="ig-typography__body-2 text">
+                  Target Duration:
+                </p>
+                <p class="text_3">
+                  {{ selectedDuration }}
+                </p>
+              </div>
+              <div class="row-layout summary-row-mode">
+                <p class="ig-typography__body-2 text">
+                  Aspect Ratio:
+                </p>
+                <p class="content">
+                  {{ targetAspectRatio }}
+                </p>
+              </div>
+              <div class="row-layout summary-row-mode">
+                <p class="ig-typography__body-2 text">
+                  Generate Subtitles:
+                </p>
+                <p class="content">
+                  {{ enableSubtitles }}
+                </p>
+              </div>
+              <div class="column-layout summary-prompt-preview">
+                <p class="ig-typography__caption text">
+                  Script / Prompt Synopsis:
+                </p>
+                <p class="ig-typography__body-2 text_1">
+                  {{ generationPrompt }}
+                </p>
+              </div>
+            </div>
+            <div class="column-layout credit-calculation-box">
+              <div class="row-layout summary-row-mode">
+                <p class="text_1">
+                  Estimated Credits Reserved
+                </p>
+                <h6 class="content_1">
+                  25 Credits
+                </h6>
+              </div>
+              <p class="ig-typography__caption text">
+                Ceiling(30s × 50 ÷ 60) = 25 credits. Permanently deducted only upon successful MP4 validation.
+              </p>
+            </div>
+            <button igxButton="contained" type="button" (click)="confirmVideoGenerationDialog.toggle()" class="generate-video">
+              <igx-icon class="icon_2">
+                auto_awesome
+              </igx-icon>
+              <span>Generate Video</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="column-layout video-generation-configurator">
+        <div class="row-layout configurator-title-row">
+          <div class="column-layout title-block">
+            <h5 class="content">
+              Live Generation Pipeline &amp; Storyboard Inspector
+            </h5>
+            <p class="ig-typography__body-2 text">
+              Autonomous 11-stage rendering execution: script deconstruction, scene generation, voiceover sync, and MP4 assembly.
+            </p>
+          </div>
+          <div class="row-layout preset-actions">
+            <igx-chip class="stage-71-1-synchronizing-audio">
+              <igx-prefix>
+                <igx-icon class="icon_4">
+                  sync
+                </igx-icon>
+              </igx-prefix>
+              Stage 7/11: Synchronizing Audio
+            </igx-chip>
+            <button igxButton="outlined" type="button" (click)="regenerateStoryboardSceneDialog.toggle()" class="cluster-status">
+              <igx-icon class="icon_1">
+                tune
+              </igx-icon>
+              <span>Regenerate Scene</span>
+            </button>
+          </div>
+        </div>
+        <div class="row-layout configurator-two-column-split">
+          <div class="column-layout inputs-form-column">
+            <div class="column-layout progress-bar-container">
+              <div class="row-layout summary-row-mode">
+                <p class="content">
+                  Job #CJ-8902 Active Progress
+                </p>
+                <p class="content_1">
+                  68% Complete
+                </p>
+              </div>
+              <igx-linear-bar [value]="68" [animationDuration]="500" textAlign="center" [textTop]="true" class="true"></igx-linear-bar>
+            </div>
+            <div class="column-layout stages-real-time-list">
+              <div class="row-layout stage-1">
+                <div class="row-layout row-layout_2">
+                  <igx-icon class="icon_3">
+                    check_circle
+                  </igx-icon>
+                  <p class="ig-typography__body-2 text_1">
+                    1. Preparing Prompt &amp; Parameter Validation
+                  </p>
+                </div>
+                <igx-badge type="success" value="Complete" class="v-34-engine"></igx-badge>
+              </div>
+              <div class="row-layout stage-1">
+                <div class="row-layout row-layout_2">
+                  <igx-icon class="icon_3">
+                    check_circle
+                  </igx-icon>
+                  <p class="ig-typography__body-2 text_1">
+                    2. Creating Multi-Scene Script
+                  </p>
+                </div>
+                <igx-badge type="success" value="Complete" class="v-34-engine"></igx-badge>
+              </div>
+              <div class="row-layout stage-1">
+                <div class="row-layout row-layout_2">
+                  <igx-icon class="icon_3">
+                    check_circle
+                  </igx-icon>
+                  <p class="ig-typography__body-2 text_1">
+                    3. Generating Sequenced Storyboard
+                  </p>
+                </div>
+                <igx-badge type="success" value="Complete" class="v-34-engine"></igx-badge>
+              </div>
+              <div class="row-layout stage-1">
+                <div class="row-layout row-layout_2">
+                  <igx-icon class="icon_3">
+                    check_circle
+                  </igx-icon>
+                  <p class="ig-typography__body-2 text_1">
+                    4. Generating Scene Visuals (4 Scenes)
+                  </p>
+                </div>
+                <igx-badge type="success" value="Complete" class="v-34-engine"></igx-badge>
+              </div>
+              <div class="row-layout stage-1">
+                <div class="row-layout row-layout_2">
+                  <igx-icon class="icon_3">
+                    check_circle
+                  </igx-icon>
+                  <p class="ig-typography__body-2 text_1">
+                    5. Processing Voiceover (Female English)
+                  </p>
+                </div>
+                <igx-badge type="success" value="Complete" class="v-34-engine"></igx-badge>
+              </div>
+              <div class="row-layout stage-1">
+                <div class="row-layout row-layout_2">
+                  <igx-icon class="icon_3">
+                    check_circle
+                  </igx-icon>
+                  <p class="ig-typography__body-2 text_1">
+                    6. Generating Cinematic Background Music
+                  </p>
+                </div>
+                <igx-badge type="success" value="Complete" class="v-34-engine"></igx-badge>
+              </div>
+              <div class="row-layout stage-7">
+                <div class="row-layout row-layout_2">
+                  <igx-icon class="icon_4">
+                    sync
+                  </igx-icon>
+                  <p class="ig-typography__body-2 content_1">
+                    7. Synchronizing Audio, Voiceover &amp; Subtitles
+                  </p>
+                </div>
+                <igx-badge value="Processing" class="v-34-engine"></igx-badge>
+              </div>
+              <div class="row-layout stage-1">
+                <div class="row-layout row-layout_2">
+                  <igx-icon class="icon_5">
+                    hourglass_empty
+                  </igx-icon>
+                  <p class="ig-typography__body-2 text">
+                    8. Rendering Full MP4 Video
+                  </p>
+                </div>
+                <igx-badge type="info" value="Queued" class="v-34-engine"></igx-badge>
+              </div>
+              <div class="row-layout stage-1">
+                <div class="row-layout row-layout_2">
+                  <igx-icon class="icon_5">
+                    verified
+                  </igx-icon>
+                  <p class="ig-typography__body-2 text">
+                    9. Validating Final Video Integrity &amp; Codec
+                  </p>
+                </div>
+                <igx-badge type="info" value="Queued" class="v-34-engine"></igx-badge>
+              </div>
+              <div class="row-layout stage-1">
+                <div class="row-layout row-layout_2">
+                  <igx-icon class="icon_5">
+                    save_alt
+                  </igx-icon>
+                  <p class="ig-typography__body-2 text">
+                    10. Storing Signed MP4 in User Vault
+                  </p>
+                </div>
+                <igx-badge type="info" value="Queued" class="v-34-engine"></igx-badge>
+              </div>
+              <div class="row-layout stage-1">
+                <div class="row-layout row-layout_2">
+                  <igx-icon class="icon_5">
+                    task_alt
+                  </igx-icon>
+                  <p class="ig-typography__body-2 text">
+                    11. Completed &amp; Credit Ledger Settled
+                  </p>
+                </div>
+                <igx-badge type="info" value="Pending" class="v-34-engine"></igx-badge>
+              </div>
+            </div>
+          </div>
+          <div class="column-layout pre-flight-summary-column">
+            <h6 class="content">
+              Active Scene Storyboard Frame
+            </h6>
+            <img src="/assets/high-fidelity-4k-rendered-cine-49098101f91c.png" alt="" class="studio-director-hero-image" />
+            <div class="column-layout stages-real-time-list">
+              <div class="row-layout summary-row-mode">
+                <p class="content">
+                  Scene 3 of 4: The Climax Transition
+                </p>
+                <igx-badge type="info" value="0:14 - 0:22 (8s)" class="v-34-engine"></igx-badge>
+              </div>
+              <p class="ig-typography__body-2 text_1">
+                Camera dollies backward revealing futuristic glass towers surrounded by electric violet auroras. Dynamic atmospheric haze with 4K motion blur.
+              </p>
+              <div class="row-layout row-layout_3">
+                <igx-chip class="camera-dolly-reverse">
+                  <igx-prefix>
+                    <igx-icon class="icon_6">
+                      place
+                    </igx-icon>
+                  </igx-prefix>
+                  Camera: Dolly Reverse
+                </igx-chip>
+                <igx-chip class="camera-dolly-reverse">
+                  <igx-prefix>
+                    <igx-icon class="icon_6">
+                      place
+                    </igx-icon>
+                  </igx-prefix>
+                  Lighting: Neon Violet
+                </igx-chip>
+                <igx-chip class="camera-dolly-reverse">
+                  <igx-prefix>
+                    <igx-icon class="icon_6">
+                      place
+                    </igx-icon>
+                  </igx-prefix>
+                  60 FPS 1080p
+                </igx-chip>
+              </div>
+            </div>
+            <div class="row-layout storyboard-action-buttons">
+              <button igxButton="flat" type="button" (click)="generationDispatchNotification.toggle()" class="preview-audio-track">
+                <igx-icon class="icon_1">
+                  volume_up
+                </igx-icon>
+                <span>Preview Audio Track</span>
+              </button>
+              <button igxButton="outlined" type="button" (click)="regenerateStoryboardSceneDialog.toggle()" class="regenerate-clip">
+                <igx-icon class="icon_1">
+                  replay
+                </igx-icon>
+                <span>Regenerate Clip</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="column-layout active-generation-jobs-queue">
+        <div class="row-layout configurator-title-row">
+          <div class="column-layout title-block">
+            <h5 class="content">
+              Active Render Queue &amp; Recent Jobs
+            </h5>
+            <p class="ig-typography__body-2 text">
+              Inspect server pipeline rendering jobs, reserved credit receipts, duration seconds, and live status.
+            </p>
+          </div>
+          <div class="row-layout preset-actions">
+            <button igxButton="flat" type="button" (click)="generationDispatchNotification.toggle()" class="preview-audio-track">
+              <igx-icon class="icon_1">
+                refresh
+              </igx-icon>
+              <span>Refresh Status</span>
+            </button>
+          </div>
+        </div>
+        <igc-grid-lite [data]="generationJobGenerationJobs" class="generation-jobs-data-table">
+          <igc-grid-lite-column field="id" dataType="string" header="id" [filterable]="true" [sortable]="true" [resizable]="true"></igc-grid-lite-column>
+          <igc-grid-lite-column field="prompt" dataType="string" header="prompt" [filterable]="true" [sortable]="true" [resizable]="true"></igc-grid-lite-column>
+          <igc-grid-lite-column field="mode" dataType="string" header="mode" [filterable]="true" [sortable]="true" [resizable]="true"></igc-grid-lite-column>
+          <igc-grid-lite-column field="style" dataType="string" header="style" [filterable]="true" [sortable]="true" [resizable]="true"></igc-grid-lite-column>
+          <igc-grid-lite-column field="aspectRatio" dataType="string" header="aspectRatio" [filterable]="true" [sortable]="true" [resizable]="true"></igc-grid-lite-column>
+          <igc-grid-lite-column field="durationSeconds" dataType="number" header="durationSeconds" [filterable]="true" [sortable]="true" [resizable]="true"></igc-grid-lite-column>
+          <igc-grid-lite-column field="creditsCost" dataType="number" header="creditsCost" [filterable]="true" [sortable]="true" [resizable]="true"></igc-grid-lite-column>
+          <igc-grid-lite-column field="currentStage" dataType="string" header="currentStage" [filterable]="true" [sortable]="true" [resizable]="true"></igc-grid-lite-column>
+          <igc-grid-lite-column field="progressPercentage" dataType="number" header="progressPercentage" [filterable]="true" [sortable]="true" [resizable]="true"></igc-grid-lite-column>
+          <igc-grid-lite-column field="previewImageUrl" dataType="string" header="previewImageUrl" [filterable]="true" [sortable]="true" [resizable]="true"></igc-grid-lite-column>
+          <igc-grid-lite-column field="createdAt" dataType="string" header="createdAt" [filterable]="true" [sortable]="true" [resizable]="true"></igc-grid-lite-column>
+        </igc-grid-lite>
+      </div>
+      <igx-dialog [closeOnOutsideSelect]="true" #confirmVideoGenerationDialog class="confirm-video-generation-dialog">
+        <igx-dialog-title>
+          Confirm Video Generation Dispatch
+        </igx-dialog-title>
+        <ng-container>
+          <div class="column-layout column-layout_2">
+            <p class="content">
+              You are queuing a new autonomous multi-scene video generation job on the CINENOVA AI engine.
+            </p>
+            <div class="column-layout column-layout_3">
+              <div class="row-layout summary-row-mode">
+                <p class="ig-typography__body-2 text">
+                  Standard Rate:
+                </p>
+                <p class="ig-typography__body-2 content">
+                  50 Credits / Minute
+                </p>
+              </div>
+              <div class="row-layout summary-row-mode">
+                <p class="ig-typography__body-2 text">
+                  Credits Reserved for Job:
+                </p>
+                <p class="content_1">
+                  25 Credits
+                </p>
+              </div>
+              <div class="row-layout summary-row-mode">
+                <p class="ig-typography__body-2 text">
+                  Current Balance:
+                </p>
+                <p class="ig-typography__body-2 content">
+                  3,200 Credits
+                </p>
+              </div>
+              <div class="row-layout summary-row-mode">
+                <p class="ig-typography__body-2 text">
+                  Balance After Completion:
+                </p>
+                <p class="zero-duplicate-deductions-guarantee">
+                  3,175 Credits
+                </p>
+              </div>
+            </div>
+            <p class="ig-typography__caption text">
+              Notice: Reserved credits are permanently deducted only after the final MP4 video has been validated and stored in your vault. If scene generation or stitching fails, reserved credits are automatically released.
+            </p>
+          </div>
+        </ng-container>
+        <igx-dialog-actions>
+          <button igxButton="flat" type="button" (click)="confirmVideoGenerationDialog.toggle()" class="cancel">
+            Cancel
+          </button>
+          <button igxButton="contained" type="button" (click)="confirmVideoGenerationDialog.toggle()" class="confirm-queue-video">
+            Confirm &amp; Queue Video
+          </button>
+        </igx-dialog-actions>
+      </igx-dialog>
+      <igx-dialog [closeOnOutsideSelect]="true" #regenerateStoryboardSceneDialog class="confirm-video-generation-dialog">
+        <igx-dialog-title>
+          Regenerate Storyboard Scene Clip
+        </igx-dialog-title>
+        <ng-container>
+          <div class="column-layout column-layout_4">
+            <p class="ig-typography__body-2 text_1">
+              Modify scene-specific parameters or re-render Scene 3 without restarting the entire 4-scene video project.
+            </p>
+            <igx-input-group type="border" class="user-input">
+              <input type="text" [(ngModel)]="value2" placeholder="Add specific camera motion or lighting change..." igxInput />
+              <label igxLabel>Adjust Scene 3 Prompt</label>
+            </igx-input-group>
+            <igx-select type="border" [(ngModel)]="value3" class="user-input">
+              <igx-select-item value="Dolly Zoom">
+                Dolly Zoom
+              </igx-select-item>
+              <igx-select-item value="Pan Right">
+                Pan Right
+              </igx-select-item>
+              <igx-select-item value="Orbit 360">
+                Orbit 360
+              </igx-select-item>
+              <igx-select-item value="Static Shot">
+                Static Shot
+              </igx-select-item>
+              <label igxLabel>Scene Camera Motion</label>
+            </igx-select>
+            <p class="ig-typography__caption text_4">
+              Scene clip re-render fee: 8 Credits (pro-rated single scene rate).
+            </p>
+          </div>
+        </ng-container>
+        <igx-dialog-actions>
+          <button igxButton="flat" type="button" (click)="regenerateStoryboardSceneDialog.toggle()" class="cancel">
+            Cancel
+          </button>
+          <button igxButton="contained" type="button" (click)="regenerateStoryboardSceneDialog.toggle()" class="confirm-queue-video">
+            Regenerate Scene Clip
+          </button>
+        </igx-dialog-actions>
+      </igx-dialog>
+      <igx-snackbar actionText="View Queue" [displayTime]="5000" (clicked)="generationDispatchNotification.toggle()" #generationDispatchNotification class="generation-dispatch-notification">
+        Generation job queued successfully. Rendering storyboard and scenes in background.
+      </igx-snackbar>
+    </div>
+  </div>
+</div>

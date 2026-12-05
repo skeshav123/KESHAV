@@ -1,0 +1,508 @@
+:host {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+}
+.column-layout {
+  display: flex;
+  flex-direction: column;
+}
+.placeholder-admin-console {
+  background-color: var(--ig-surface-900);
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 0;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout {
+  display: flex;
+}
+.row-layout_1 {
+  justify-content: center;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 0;
+  position: relative;
+  padding: 48px 32px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-shrink: 0;
+}
+.column-layout_1 {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 24px;
+  position: relative;
+  width: 100%;
+  min-width: 100%;
+  max-width: 1280px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.admin-header-section {
+  background-color: var(--ig-surface-800);
+  border-color: var(--ig-surface-700);
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 12px;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 20px;
+  position: relative;
+  padding: 24px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_2 {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 16px 24px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.column-layout_2 {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 8px;
+  position: relative;
+  min-width: 320px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.row-layout_3 {
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  gap: 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_4 {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  align-content: flex-start;
+  gap: 12px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.platform-business-kpis-section {
+  background-color: var(--ig-surface-800);
+  border-color: var(--ig-surface-700);
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 12px;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  padding: 24px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_5 {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  align-content: flex-start;
+  gap: 8px 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.column-layout_3 {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 4px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.row-layout_6 {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.card {
+  --background: var(--ig-surface-700);
+  --outline-color: var(--ig-surface-600);
+  min-width: 260px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.column-layout_4 {
+  justify-content: space-between;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 12px;
+  position: relative;
+  padding: 20px;
+  min-width: 50px;
+  min-height: 50px;
+}
+.row-layout_7 {
+  justify-content: space-between;
+  align-items: center;
+  align-content: flex-start;
+  gap: 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_8 {
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  gap: 4px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_9 {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.column-layout_5 {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 4px;
+  position: relative;
+  min-width: 320px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.row-layout_10 {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  align-content: flex-start;
+  gap: 8px 12px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_11 {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  align-content: flex-start;
+  gap: 12px 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_12 {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  align-content: flex-start;
+  gap: 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_13 {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  align-content: flex-start;
+  gap: 12px;
+  position: relative;
+  min-width: 280px;
+}
+.column-layout_6 {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  padding: 12px 0;
+  min-width: 50px;
+  min-height: 50px;
+}
+.row-layout_14 {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  align-content: flex-start;
+  gap: 12px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.cinenova-ai-video-studio {
+  width: max-content;
+  height: max-content;
+}
+.banner {
+  height: max-content;
+  min-width: min-content;
+  flex-shrink: 0;
+}
+.grant-or-adjust-user-credits {
+  position: absolute;
+}
+.snackbar {
+  height: max-content;
+  min-width: 344px;
+}
+.system-control-cluster-operations {
+  color: var(--ig-primary-500);
+  height: max-content;
+  min-width: min-content;
+}
+.content {
+  color: var(--ig-gray-900);
+  height: max-content;
+  min-width: min-content;
+}
+.text {
+  color: var(--ig-gray-700);
+  height: max-content;
+  min-width: min-content;
+}
+.icon {
+  color: var(--ig-primary-400);
+}
+.icon_1 {
+  color: var(--ig-primary-500-contrast);
+}
+.icon_2 {
+  --size: 24px;
+  font-size: 24px;
+  width: 24px;
+  height: 24px;
+  color: var(--ig-success-500);
+}
+.live-cluster-synced {
+  --ig-size: var(--ig-size-small);
+  width: max-content;
+  height: max-content;
+}
+.icon_3 {
+  --size: 18px;
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+  color: var(--ig-primary-500);
+}
+.avatar {
+  --ig-size: var(--ig-size-small);
+  --igx-avatar-background: var(--ig-primary-500);
+}
+.icon_4 {
+  --size: 18px;
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+  color: var(--ig-success-500);
+}
+.text_1 {
+  color: var(--ig-success-500);
+  height: max-content;
+  min-width: min-content;
+}
+.avatar_1 {
+  --ig-size: var(--ig-size-small);
+  --igx-avatar-background: var(--ig-success-500);
+}
+.icon_5 {
+  color: var(--ig-success-500-contrast);
+}
+.avatar_2 {
+  --ig-size: var(--ig-size-small);
+  --igx-avatar-background: var(--ig-warn-500);
+}
+.icon_6 {
+  color: var(--ig-warn-500-contrast);
+}
+.icon_7 {
+  --size: 18px;
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+  color: var(--ig-info-500);
+}
+.margin {
+  color: var(--ig-info-500);
+  height: max-content;
+  min-width: min-content;
+}
+.avatar_3 {
+  --ig-size: var(--ig-size-small);
+  --igx-avatar-background: var(--ig-secondary-500);
+}
+.icon_8 {
+  color: var(--ig-secondary-500-contrast);
+}
+.icon_9 {
+  --size: 18px;
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+  color: var(--ig-gray-700);
+}
+.icon_10 {
+  --size: 18px;
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+  color: var(--ig-warn-500);
+}
+.avatar_4::part(base) {
+  --igx-avatar-color: var(--ig-primary-500-contrast);
+}
+.avatar_1_1::part(base) {
+  --igx-avatar-color: var(--ig-success-500-contrast);
+}
+.avatar_2_1::part(base) {
+  --igx-avatar-color: var(--ig-warn-500-contrast);
+}
+.avatar_3_1::part(base) {
+  --igx-avatar-color: var(--ig-secondary-500-contrast);
+}
+.apex-chart {
+  width: 100%;
+  min-width: 100%;
+  min-height: 360px;
+  max-width: 100%;
+  flex-shrink: 0;
+}
+.cluster-status {
+  --foreground: var(--ig-primary-400);
+  --border-color: var(--ig-surface-700);
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+  flex-shrink: 0;
+}
+.configure-provider {
+  --foreground: var(--ig-primary-500-contrast);
+  --background: var(--ig-primary-500);
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+  flex-shrink: 0;
+}
+.acknowledge {
+  --foreground: var(--ig-gray-700);
+  --ig-size: var(--ig-size-small);
+  height: max-content;
+}
+.view-gpu-telemetry {
+  --foreground: var(--ig-primary-400);
+  --border-color: var(--ig-surface-700);
+  --ig-size: var(--ig-size-small);
+  height: max-content;
+}
+.button-group {
+  height: max-content;
+  min-width: min-content;
+  flex-shrink: 0;
+}
+.search-accounts {
+  min-width: 280px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.user-input_1 {
+  min-width: 180px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.account-status {
+  min-width: 160px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.reset {
+  --foreground: var(--ig-primary-400);
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+  flex-shrink: 0;
+}
+.user-input {
+  height: max-content;
+  min-width: min-content;
+}
+.cancel {
+  --foreground: var(--ig-gray-700);
+  --border-color: var(--ig-surface-600);
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+}
+.apply-adjustment {
+  --foreground: var(--ig-primary-500-contrast);
+  --background: var(--ig-primary-500);
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+}
+.enable-live-routing {
+  width: max-content;
+  height: max-content;
+}
+.verify-handshake {
+  --foreground: var(--ig-primary-400);
+  --border-color: var(--ig-surface-600);
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+}
+.grid {
+  --ig-size: var(--ig-size-medium);
+  min-width: 100%;
+  min-height: 360px;
+  max-width: 100%;
+  flex-shrink: 0;
+}
+.grid_1 {
+  --ig-size: var(--ig-size-medium);
+  min-width: 100%;
+  min-height: 420px;
+  max-width: 100%;
+  flex-shrink: 0;
+}

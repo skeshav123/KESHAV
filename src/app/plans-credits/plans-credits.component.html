@@ -1,0 +1,770 @@
+<div class="column-layout placeholder-plans-credits">
+  <div class="row-layout plans-and-credits-page-root">
+    <div class="column-layout plans-and-credits-container">
+      <div class="column-layout credit-ledger-balance-and-status-section">
+        <div class="row-layout ledger-header-row">
+          <div class="column-layout title-block">
+            <h3 class="content">
+              Subscription Plans &amp; Credit Ledger
+            </h3>
+            <p class="page-subtitle">
+              CINENOVA AI Video Studio — Active credit balance, reserve queues, tier billing, and rupee transactions
+            </p>
+          </div>
+          <div class="row-layout header-actions">
+            <button igxButton="outlined" type="button" (click)="promotionalCreditBonusBanner.toggle()" class="toggle-plan-bonus-banner-button">
+              <igx-icon class="icon">
+                campaign
+              </igx-icon>
+              <span>View Plan Bonus</span>
+            </button>
+            <button igxButton="contained" type="button" (click)="securePaymentCheckoutDialog.toggle()" class="buy-credit-pack-dialog-trigger">
+              <igx-icon class="icon_1">
+                shopping_bag
+              </igx-icon>
+              <span>Buy Credit Pack</span>
+            </button>
+            <button igxButton="outlined" type="button" [routerLink]="[`/video-studio`]" class="toggle-plan-bonus-banner-button">
+              <igx-icon class="icon">
+                movie_creation
+              </igx-icon>
+              <span>Launch Studio</span>
+            </button>
+          </div>
+        </div>
+        <div class="row-layout kpi-cards-row">
+          <igx-card class="available-credits-card">
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Available Credits
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Instant Render Allowance
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout available-credits-content">
+                <div class="row-layout metric-display">
+                  <h4 class="content_1">
+                    2,450
+                  </h4>
+                  <igx-chip class="balance-health-chip">
+                    <igx-prefix>
+                      <igx-icon class="verified-icon">
+                        verified
+                      </igx-icon>
+                    </igx-prefix>
+                    76.5% Intact
+                  </igx-chip>
+                </div>
+                <p class="ig-typography__caption page-subtitle">
+                  3,200 Monthly Credits allocated on Pro Plan. Deducted strictly after MP4 rendering validation.
+                </p>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="available-credits-card">
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Reserved in Queue
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Active Scene Pipeline
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout available-credits-content">
+                <div class="row-layout metric-display">
+                  <h4 class="reserved-value">
+                    125 Credits
+                  </h4>
+                  <igx-chip class="balance-health-chip">
+                    <igx-prefix>
+                      <igx-icon class="queue-sync-icon">
+                        sync
+                      </igx-icon>
+                    </igx-prefix>
+                    2 Jobs In-Flight
+                  </igx-chip>
+                </div>
+                <p class="ig-typography__caption page-subtitle">
+                  Locked while multi-scene storyboard synthesis runs. Automatically released if generation times out.
+                </p>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="available-credits-card">
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Active Subscription
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Monthly Billing Schedule
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout available-credits-content">
+                <div class="row-layout metric-display">
+                  <h5 class="content">
+                    Pro (₹299/mo)
+                  </h5>
+                  <igx-badge value="Active" class="tier-badge"></igx-badge>
+                </div>
+                <p class="ig-typography__caption page-subtitle">
+                  Next renewal &amp; 3,200 credit top-up: 28 Nov 2025. Razorpay automated mandate enabled.
+                </p>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="available-credits-card">
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Monthly Consumption
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Credit Utilization Rate
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="row-layout meter-content-layout">
+                <div class="column-layout title-block">
+                  <p class="ig-typography__subtitle-1 content">
+                    750 Used
+                  </p>
+                  <p class="ig-typography__caption page-subtitle">
+                    of 3,200 Monthly Pool
+                  </p>
+                  <p class="ig-typography__caption content_1">
+                    50 Credits / min rate
+                  </p>
+                </div>
+                <igx-circular-bar [value]="76" [animationDuration]="500" class="credit-depletion-meter"></igx-circular-bar>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+        </div>
+      </div>
+      <div class="column-layout subscription-tier-selector-section">
+        <igx-banner #promotionalCreditBonusBanner class="promotional-credit-bonus-banner">
+          <p>
+            Special introductory credit top-up bonus active: Get 20% extra credits on Pro and Premium annual renewals.
+          </p>
+          <igx-banner-actions>
+            <button igxButton="flat" type="button" (click)="securePaymentCheckoutDialog.toggle()" class="banner-upgrade-action">
+              Claim 20% Bonus
+            </button>
+            <button igxButton="flat" type="button" (click)="promotionalCreditBonusBanner.toggle()" class="banner-dismiss-action">
+              Dismiss
+            </button>
+          </igx-banner-actions>
+          <igx-icon class="bonus-icon">
+            stars
+          </igx-icon>
+        </igx-banner>
+        <div class="column-layout tier-header-block">
+          <h5 class="content">
+            Subscription Plans &amp; Credit Allocations
+          </h5>
+          <p class="page-subtitle">
+            Scale your CINENOVA AI video production pipeline with dedicated monthly credits, higher resolutions, and priority rendering queues.
+          </p>
+        </div>
+        <div class="row-layout pricing-tiers-grid">
+          <igx-card class="available-credits-card">
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Free Tier
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                For Testing &amp; Prompt Exploration
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout free-plan-content">
+                <div class="column-layout price-block">
+                  <h3 class="content">
+                    ₹0
+                  </h3>
+                  <p class="ig-typography__caption page-subtitle">
+                    Forever Free / Account creation
+                  </p>
+                </div>
+                <div class="row-layout credits-feature">
+                  <igx-icon class="credits-icon">
+                    toll
+                  </igx-icon>
+                  <p class="ig-typography__subtitle-1 content">
+                    200 Monthly Credits
+                  </p>
+                </div>
+                <div class="column-layout features-list">
+                  <div class="row-layout credits-feature">
+                    <igx-icon class="check-icon">
+                      check_circle
+                    </igx-icon>
+                    <p class="ig-typography__body-2 text-f1">
+                      720p HD Video Output
+                    </p>
+                  </div>
+                  <div class="row-layout credits-feature">
+                    <igx-icon class="check-icon">
+                      check_circle
+                    </igx-icon>
+                    <p class="ig-typography__body-2 text-f1">
+                      10s &amp; 20s Short Clip Duration
+                    </p>
+                  </div>
+                  <div class="row-layout credits-feature">
+                    <igx-icon class="check-icon">
+                      check_circle
+                    </igx-icon>
+                    <p class="ig-typography__body-2 text-f1">
+                      Standard Processing Queue
+                    </p>
+                  </div>
+                  <div class="row-layout credits-feature">
+                    <igx-icon class="check-icon">
+                      check_circle
+                    </igx-icon>
+                    <p class="ig-typography__body-2 text-f1">
+                      CINENOVA Watermark Included
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart>
+                <button igxButton="outlined" disabled="true" type="button" (click)="billingConfirmationSnackbar.toggle()" class="select-free-button">
+                  Active Base Tier
+                </button>
+              </ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="available-credits-card">
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Starter Tier
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                For Social Creators &amp; Reels
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout free-plan-content">
+                <div class="column-layout price-block">
+                  <h3 class="content">
+                    ₹199
+                  </h3>
+                  <p class="ig-typography__caption page-subtitle">
+                    per month / billed monthly
+                  </p>
+                </div>
+                <div class="row-layout credits-feature">
+                  <igx-icon class="credits-icon">
+                    toll
+                  </igx-icon>
+                  <p class="ig-typography__subtitle-1 content">
+                    1,600 Monthly Credits
+                  </p>
+                </div>
+                <div class="column-layout features-list">
+                  <div class="row-layout credits-feature">
+                    <igx-icon class="credits-icon">
+                      check_circle
+                    </igx-icon>
+                    <p class="ig-typography__body-2 text-f1">
+                      1080p Full HD Resolution
+                    </p>
+                  </div>
+                  <div class="row-layout credits-feature">
+                    <igx-icon class="credits-icon">
+                      check_circle
+                    </igx-icon>
+                    <p class="ig-typography__body-2 text-f1">
+                      Up to 2-Minute Video Length
+                    </p>
+                  </div>
+                  <div class="row-layout credits-feature">
+                    <igx-icon class="credits-icon">
+                      check_circle
+                    </igx-icon>
+                    <p class="ig-typography__body-2 text-f1">
+                      Priority Render Queue Access
+                    </p>
+                  </div>
+                  <div class="row-layout credits-feature">
+                    <igx-icon class="credits-icon">
+                      check_circle
+                    </igx-icon>
+                    <p class="ig-typography__body-2 text-f1">
+                      Watermark-Free MP4 Downloads
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart>
+                <button igxButton="outlined" type="button" (click)="securePaymentCheckoutDialog.toggle()" class="select-free-button">
+                  Switch to Starter
+                </button>
+              </ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="pro-plan-card">
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Pro Studio
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Most Popular for Creators &amp; Agencies
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout free-plan-content">
+                <div class="row-layout popular-badge">
+                  <div class="column-layout price-block_1">
+                    <h3 class="price-number">
+                      ₹299
+                    </h3>
+                    <p class="ig-typography__caption page-subtitle">
+                      per month / billed monthly
+                    </p>
+                  </div>
+                  <igx-badge type="success" value="CURRENT PLAN" class="tier-badge"></igx-badge>
+                </div>
+                <div class="row-layout credits-feature">
+                  <igx-icon class="credits-icon">
+                    toll
+                  </igx-icon>
+                  <p class="ig-typography__subtitle-1 content">
+                    3,200 Monthly Credits
+                  </p>
+                </div>
+                <div class="column-layout features-list">
+                  <div class="row-layout credits-feature">
+                    <igx-icon class="credits-icon">
+                      check_circle
+                    </igx-icon>
+                    <p class="ig-typography__body-2 text-f1">
+                      2K High-Fidelity Video Quality
+                    </p>
+                  </div>
+                  <div class="row-layout credits-feature">
+                    <igx-icon class="credits-icon">
+                      check_circle
+                    </igx-icon>
+                    <p class="ig-typography__body-2 text-f1">
+                      Up to 5-Minute Storyboard Stitching
+                    </p>
+                  </div>
+                  <div class="row-layout credits-feature">
+                    <igx-icon class="credits-icon">
+                      check_circle
+                    </igx-icon>
+                    <p class="ig-typography__body-2 text-f1">
+                      Dual Voiceover (Hindi + English)
+                    </p>
+                  </div>
+                  <div class="row-layout credits-feature">
+                    <igx-icon class="credits-icon">
+                      check_circle
+                    </igx-icon>
+                    <p class="ig-typography__body-2 text-f1">
+                      Automated Background Music Sync
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart>
+                <button igxButton="contained" disabled="true" type="button" (click)="billingConfirmationSnackbar.toggle()" class="current-plan-pro-button">
+                  Current Active Plan
+                </button>
+              </ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="available-credits-card">
+            <igx-card-header>
+              <h3 igxCardHeaderTitle>
+                Premium Cinema
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                For Film Studios &amp; Production
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout free-plan-content">
+                <div class="column-layout price-block">
+                  <h3 class="content">
+                    ₹599
+                  </h3>
+                  <p class="ig-typography__caption page-subtitle">
+                    per month / billed monthly
+                  </p>
+                </div>
+                <div class="row-layout credits-feature">
+                  <igx-icon class="credits-icon">
+                    toll
+                  </igx-icon>
+                  <p class="ig-typography__subtitle-1 content">
+                    5,000 Monthly Credits
+                  </p>
+                </div>
+                <div class="column-layout features-list">
+                  <div class="row-layout credits-feature">
+                    <igx-icon class="credits-icon">
+                      check_circle
+                    </igx-icon>
+                    <p class="ig-typography__body-2 text-f1">
+                      4K Ultra HD Cinema Resolution
+                    </p>
+                  </div>
+                  <div class="row-layout credits-feature">
+                    <igx-icon class="credits-icon">
+                      check_circle
+                    </igx-icon>
+                    <p class="ig-typography__body-2 text-f1">
+                      Up to 10-Minute Long-Form Videos
+                    </p>
+                  </div>
+                  <div class="row-layout credits-feature">
+                    <igx-icon class="credits-icon">
+                      check_circle
+                    </igx-icon>
+                    <p class="ig-typography__body-2 text-f1">
+                      Custom Script &amp; Camera Movement
+                    </p>
+                  </div>
+                  <div class="row-layout credits-feature">
+                    <igx-icon class="credits-icon">
+                      check_circle
+                    </igx-icon>
+                    <p class="ig-typography__body-2 text-f1">
+                      Dedicated GPU Render Lane
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart>
+                <button igxButton="contained" type="button" (click)="securePaymentCheckoutDialog.toggle()" class="current-plan-pro-button">
+                  Upgrade to Premium
+                </button>
+              </ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+        </div>
+      </div>
+      <div class="column-layout subscription-tier-selector-section">
+        <div class="column-layout tier-header-block">
+          <h5 class="content">
+            Dynamic Video Duration to Credit Estimator
+          </h5>
+          <p class="page-subtitle">
+            CINENOVA AI operates on an exact generation rate of 50 credits per minute. Credits are calculated using Ceiling(Duration in Seconds × 50 ÷ 60).
+          </p>
+        </div>
+        <div class="row-layout calculator-form-and-summary-split">
+          <div class="column-layout calculator-controls-column">
+            <div class="column-layout features-list">
+              <div class="row-layout popular-badge">
+                <p class="content">
+                  Video Duration Target
+                </p>
+                <button igxButton="outlined" type="button" (click)="clickSetStandard60sButton()" class="set-standard-6-0s-button">
+                  <igx-icon class="icon">
+                    timer
+                  </igx-icon>
+                  <span>Set Standard 60s</span>
+                </button>
+              </div>
+              <igx-slider [ngModel]="calculatorTargetSeconds" [minValue]="10" [maxValue]="600" [step]="5" [primaryTicks]="5" [secondaryTicks]="2" [secondaryTickLabels]="false" [showTicks]="true" [showTicks]="true" (ngModelChange)="calculatorTargetSeconds = $event" class="video-duration-slider"></igx-slider>
+              <div class="row-layout popular-badge">
+                <p class="ig-typography__caption page-subtitle">
+                  10 Seconds (9 Credits)
+                </p>
+                <p class="ig-typography__caption page-subtitle">
+                  1 Minute (50 Credits)
+                </p>
+                <p class="ig-typography__caption page-subtitle">
+                  10 Minutes (500 Credits)
+                </p>
+              </div>
+            </div>
+            <div class="column-layout features-list">
+              <igx-select type="border" [(ngModel)]="calculatorResolutionTier" class="resolution-tier-select">
+                <igx-select-item value="720p HD">
+                  720p HD
+                </igx-select-item>
+                <igx-select-item value="1080p Full HD">
+                  1080p Full HD
+                </igx-select-item>
+                <igx-select-item value="2K">
+                  2K
+                </igx-select-item>
+                <igx-select-item value="4K">
+                  4K
+                </igx-select-item>
+                <label igxLabel>Output Resolution</label>
+              </igx-select>
+              <p class="ig-typography__caption page-subtitle">
+                High-fidelity 2K and 4K outputs utilize multi-pass neural upscaling during final MP4 encoding.
+              </p>
+            </div>
+            <div class="row-layout formula-callout-box">
+              <igx-icon class="formula-info-icon">
+                info
+              </igx-icon>
+              <div class="column-layout formula-text">
+                <p class="content">
+                  Anti-Overcharge Server Verification
+                </p>
+                <p class="ig-typography__caption page-subtitle">
+                  Credits are reserved upon job submission. If scene synthesis fails or aborts, reserved credits are auto-refunded to your ledger.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="column-layout calculator-reader-column">
+            <igx-card class="estimation-summary-card">
+              <igx-card-header>
+                <h3 igxCardHeaderTitle>
+                  Credit Estimation Card
+                </h3>
+                <h5 igxCardHeaderSubtitle>
+                  Dynamic Generation Requirement
+                </h5>
+              </igx-card-header>
+              <igx-card-content>
+                <div class="column-layout estimation-summary-content">
+                  <div class="row-layout duration-reader-row">
+                    <p class="ig-typography__body-2 page-subtitle">
+                      Target Duration (Seconds):
+                    </p>
+                    <p class="content">
+                      {{ calculatorTargetSeconds }}
+                    </p>
+                  </div>
+                  <div class="row-layout duration-reader-row">
+                    <p class="ig-typography__body-2 page-subtitle">
+                      Export Resolution Tier:
+                    </p>
+                    <p class="content_1">
+                      {{ calculatorResolutionTier }}
+                    </p>
+                  </div>
+                  <div class="row-layout duration-reader-row">
+                    <p class="ig-typography__body-2 page-subtitle">
+                      Rate Rule:
+                    </p>
+                    <p class="ig-typography__caption text-f1">
+                      50 Credits / 60 Secs
+                    </p>
+                  </div>
+                  <div class="row-layout estimated-credits-row">
+                    <p class="content">
+                      Required Credits:
+                    </p>
+                    <h4 class="content_1">
+                      50 Credits
+                    </h4>
+                  </div>
+                  <div class="row-layout duration-reader-row">
+                    <p class="ig-typography__body-2 page-subtitle">
+                      Current Ledger Balance:
+                    </p>
+                    <p class="content">
+                      2,450 Credits
+                    </p>
+                  </div>
+                  <div class="row-layout duration-reader-row">
+                    <p class="ig-typography__body-2 page-subtitle">
+                      Balance After Job:
+                    </p>
+                    <p class="impact-value">
+                      2,400 Credits
+                    </p>
+                  </div>
+                  <p class="ig-typography__caption page-subtitle">
+                    Credits are reserved instantly and permanently deducted only after MP4 is encoded, validated, and stored.
+                  </p>
+                </div>
+              </igx-card-content>
+              <igx-card-actions>
+                <ng-container igxStart>
+                  <button igxButton="contained" type="button" [routerLink]="[`/video-studio`]" class="current-plan-pro-button">
+                    <igx-icon class="icon_1">
+                      tune
+                    </igx-icon>
+                    <span>Launch Video Studio with Duration</span>
+                  </button>
+                </ng-container>
+                <ng-container igxEnd></ng-container>
+              </igx-card-actions>
+            </igx-card>
+          </div>
+        </div>
+      </div>
+      <div class="column-layout credit-ledger-balance-and-status-section">
+        <div class="row-layout ledger-header-row_1">
+          <div class="column-layout title-block">
+            <h5 class="content">
+              Verified Credit Ledger &amp; Invoice History
+            </h5>
+            <p class="page-subtitle">
+              Complete audit trail of monthly allocations, render reservations, completed MP4 deductions, and verified rupee payments.
+            </p>
+          </div>
+          <div class="row-layout ledger-filter-badges">
+            <igx-chip class="balance-health-chip">
+              <igx-prefix>
+                <igx-icon class="all-icon">
+                  receipt_long
+                </igx-icon>
+              </igx-prefix>
+              All Transactions
+            </igx-chip>
+            <igx-chip class="balance-health-chip">
+              <igx-prefix>
+                <igx-icon class="all-icon">
+                  movie_filter
+                </igx-icon>
+              </igx-prefix>
+              Render Deductions
+            </igx-chip>
+            <igx-chip class="balance-health-chip">
+              <igx-prefix>
+                <igx-icon class="all-icon">
+                  payments
+                </igx-icon>
+              </igx-prefix>
+              UPI / Invoices
+            </igx-chip>
+          </div>
+        </div>
+        <igx-grid [data]="creditTransactionAuditCreditTransactions" primaryKey="id" [allowFiltering]="true" filterMode="excelStyleFilter" width="100%" class="credit-transactions-grid">
+          <igx-column field="id" dataType="string" header="id" [filterable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="transactionType" dataType="string" header="transactionType" [filterable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="amountCredits" dataType="number" header="amountCredits" [filterable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="balanceAfter" dataType="number" header="balanceAfter" [filterable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="amountPaidInr" dataType="number" header="amountPaidInr" [filterable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="description" dataType="string" header="description" [filterable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="status" dataType="string" header="status" [filterable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="timestamp" dataType="date" header="timestamp" [filterable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+        </igx-grid>
+      </div>
+      <igx-dialog [closeOnOutsideSelect]="true" #securePaymentCheckoutDialog class="secure-payment-checkout-dialog">
+        <igx-dialog-title>
+          Secure Payment &amp; Credit Pack Checkout
+        </igx-dialog-title>
+        <ng-container>
+          <div class="column-layout free-plan-content">
+            <p class="ig-typography__body-2 page-subtitle">
+              Select an instant credit top-up or upgrade plan. Credits are allocated immediately upon server-side webhook verification.
+            </p>
+            <igx-select type="border" [(ngModel)]="value" class="resolution-tier-select">
+              <igx-select-item value="Starter Top-Up: 1,600 Credits (₹199)">
+                Starter Top-Up: 1,600 Credits (₹199)
+              </igx-select-item>
+              <igx-select-item value="Pro Top-Up: 3,200 Credits (₹299)">
+                Pro Top-Up: 3,200 Credits (₹299)
+              </igx-select-item>
+              <igx-select-item value="Premium Top-Up: 5,000 Credits (₹599)">
+                Premium Top-Up: 5,000 Credits (₹599)
+              </igx-select-item>
+              <igx-select-item value="Studio Mega-Pack: 10,000 Credits (₹1,099)">
+                Studio Mega-Pack: 10,000 Credits (₹1,099)
+              </igx-select-item>
+              <label igxLabel>Credit Pack / Subscription Tier</label>
+            </igx-select>
+            <div class="column-layout features-list">
+              <p class="content">
+                Authorized Payment Gateway
+              </p>
+              <igx-radio-group alignment="vertical" [(ngModel)]="value1" class="payment-method-radios">
+                <igx-radio value="UPI Instant (Google Pay, PhonePe, Paytm)">
+                  UPI Instant (Google Pay, PhonePe, Paytm, BHIM)
+                </igx-radio>
+                <igx-radio value="Credit/Debit Card via Razorpay">
+                  Credit / Debit Card (Visa, MasterCard, RuPay)
+                </igx-radio>
+                <igx-radio value="NetBanking via Razorpay">
+                  NetBanking (HDFC, ICICI, SBI, Axis)
+                </igx-radio>
+              </igx-radio-group>
+            </div>
+            <div class="row-layout security-note-row">
+              <igx-icon class="verified-icon">
+                lock
+              </igx-icon>
+              <p class="ig-typography__caption page-subtitle">
+                Idempotency-locked checkout. Server verifies payment signature before crediting ledger balance.
+              </p>
+            </div>
+            <div class="column-layout amount-breakdown">
+              <div class="row-layout popular-badge">
+                <p class="ig-typography__body-2 page-subtitle">
+                  Plan Base (INR):
+                </p>
+                <p class="content">
+                  ₹299.00
+                </p>
+              </div>
+              <div class="row-layout popular-badge">
+                <p class="ig-typography__body-2 page-subtitle">
+                  GST (18%):
+                </p>
+                <p class="content">
+                  ₹53.82
+                </p>
+              </div>
+              <div class="row-layout total-row">
+                <h6 class="content">
+                  Total Payable Amount:
+                </h6>
+                <h5 class="content_1">
+                  ₹352.82
+                </h5>
+              </div>
+            </div>
+          </div>
+        </ng-container>
+        <igx-dialog-actions>
+          <button igxButton="outlined" type="button" (click)="securePaymentCheckoutDialog.toggle()" class="dialog-cancel-button">
+            Cancel
+          </button>
+          <button igxButton="contained" type="button" (click)="securePaymentCheckoutDialog.toggle()" class="current-plan-pro-button">
+            Authorize ₹352.82 &amp; Top-Up
+          </button>
+        </igx-dialog-actions>
+      </igx-dialog>
+      <igx-snackbar actionText="OK" (clicked)="billingConfirmationSnackbar.toggle()" #billingConfirmationSnackbar class="billing-confirmation-snackbar">
+        Subscription tier updated successfully. Credits added to verified account ledger.
+      </igx-snackbar>
+    </div>
+  </div>
+</div>

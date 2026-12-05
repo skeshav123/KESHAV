@@ -1,0 +1,539 @@
+<div class="column-layout placeholder-admin-console">
+  <div class="row-layout row-layout_1">
+    <div class="column-layout column-layout_1">
+      <div class="column-layout admin-header-section">
+        <div class="row-layout row-layout_2">
+          <div class="column-layout column-layout_2">
+            <div class="row-layout row-layout_3">
+              <igx-badge value="CINENOVA AI VIDEO STUDIO" class="cinenova-ai-video-studio"></igx-badge>
+              <p class="ig-typography__overline system-control-cluster-operations">
+                SYSTEM CONTROL &amp; CLUSTER OPERATIONS
+              </p>
+            </div>
+            <h3 class="content">
+              Admin Console &amp; Render Orchestration
+            </h3>
+            <p class="text">
+              Monitor multi-scene render queues, benchmark AI synthesis provider latencies, audit user credit transactions at 50 credits/minute, and configure authorized model credentials.
+            </p>
+          </div>
+          <div class="row-layout row-layout_4">
+            <button igxButton="outlined" type="button" (click)="banner.toggle()" class="cluster-status">
+              <igx-icon class="icon">
+                notifications_active
+              </igx-icon>
+              <span>Cluster Status</span>
+            </button>
+            <button igxButton="outlined" type="button" (click)="snackbar.toggle()" class="cluster-status">
+              <igx-icon class="icon">
+                speed
+              </igx-icon>
+              <span>Test All Integrations</span>
+            </button>
+            <button igxButton="outlined" type="button" (click)="grantOrAdjustUserCredits.toggle()" class="cluster-status">
+              <igx-icon class="icon">
+                add_card
+              </igx-icon>
+              <span>Grant User Credits</span>
+            </button>
+            <button igxButton="contained" type="button" (click)="configureAIVideoGenerationProvider.toggle()" class="configure-provider">
+              <igx-icon class="icon_1">
+                add_circle
+              </igx-icon>
+              <span>Configure Provider</span>
+            </button>
+          </div>
+        </div>
+        <igx-banner #banner class="banner">
+          <p>
+            GPU Worker Cluster status: 4 providers online with 99.4% average synthesis success rate.
+          </p>
+          <igx-banner-actions>
+            <button igxButton="flat" type="button" (click)="banner.toggle()" class="acknowledge">
+              Acknowledge
+            </button>
+            <button igxButton="outlined" type="button" (click)="banner.toggle()" class="view-gpu-telemetry">
+              View GPU Telemetry
+            </button>
+          </igx-banner-actions>
+          <igx-icon class="icon_2">
+            verified
+          </igx-icon>
+        </igx-banner>
+      </div>
+      <div class="column-layout platform-business-kpis-section">
+        <div class="row-layout row-layout_5">
+          <div class="column-layout column-layout_3">
+            <h5 class="content">
+              Platform Performance &amp; Revenue Metrics
+            </h5>
+            <p class="ig-typography__body-2 text">
+              Real-time aggregate telemetry across registered creators, video generation runtimes, and active subscription billing tiers.
+            </p>
+          </div>
+          <igx-chip class="live-cluster-synced">
+            <igx-prefix>
+              <igx-icon class="icon_3">
+                sync
+              </igx-icon>
+            </igx-prefix>
+            Live Cluster Synced
+          </igx-chip>
+        </div>
+        <div class="row-layout row-layout_6">
+          <igx-card class="card">
+            <igx-card-content>
+              <div class="column-layout column-layout_4">
+                <div class="row-layout row-layout_7">
+                  <p class="ig-typography__overline text">
+                    TOTAL CREATOR ACCOUNTS
+                  </p>
+                  <igx-avatar shape="rounded" class="avatar avatar_4">
+                    <igx-icon class="icon_1">
+                      group
+                    </igx-icon>
+                  </igx-avatar>
+                </div>
+                <h4 class="content">
+                  18,420
+                </h4>
+                <div class="row-layout row-layout_8">
+                  <igx-icon class="icon_4">
+                    trending_up
+                  </igx-icon>
+                  <p class="ig-typography__caption text_1">
+                    +19.2%
+                  </p>
+                  <p class="ig-typography__caption text">
+                    active creators this month
+                  </p>
+                </div>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="card">
+            <igx-card-content>
+              <div class="column-layout column-layout_4">
+                <div class="row-layout row-layout_7">
+                  <p class="ig-typography__overline text">
+                    MONTHLY REVENUE (INR)
+                  </p>
+                  <igx-avatar shape="rounded" class="avatar_1 avatar_1_1">
+                    <igx-icon class="icon_5">
+                      currency_rupee
+                    </igx-icon>
+                  </igx-avatar>
+                </div>
+                <h4 class="content">
+                  ₹4,82,400
+                </h4>
+                <div class="row-layout row-layout_8">
+                  <igx-icon class="icon_4">
+                    trending_up
+                  </igx-icon>
+                  <p class="ig-typography__caption text_1">
+                    +26.4%
+                  </p>
+                  <p class="ig-typography__caption text">
+                    Pro &amp; Premium renewals
+                  </p>
+                </div>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="card">
+            <igx-card-content>
+              <div class="column-layout column-layout_4">
+                <div class="row-layout row-layout_7">
+                  <p class="ig-typography__overline text">
+                    GPU SYNTHESIS EXPENSES
+                  </p>
+                  <igx-avatar shape="rounded" class="avatar_2 avatar_2_1">
+                    <igx-icon class="icon_6">
+                      developer_board
+                    </igx-icon>
+                  </igx-avatar>
+                </div>
+                <h4 class="content">
+                  ₹1,12,350
+                </h4>
+                <div class="row-layout row-layout_8">
+                  <igx-icon class="icon_7">
+                    check_circle
+                  </igx-icon>
+                  <p class="ig-typography__caption margin">
+                    23.3% Margin
+                  </p>
+                  <p class="ig-typography__caption text">
+                    provider API cost ratio
+                  </p>
+                </div>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="card">
+            <igx-card-content>
+              <div class="column-layout column-layout_4">
+                <div class="row-layout row-layout_7">
+                  <p class="ig-typography__overline text">
+                    CREDITS DEDUCTED TODAY
+                  </p>
+                  <igx-avatar shape="rounded" class="avatar_3 avatar_3_1">
+                    <igx-icon class="icon_8">
+                      toll
+                    </igx-icon>
+                  </igx-avatar>
+                </div>
+                <h4 class="content">
+                  148,600
+                </h4>
+                <div class="row-layout row-layout_8">
+                  <igx-icon class="icon_4">
+                    movie_filter
+                  </igx-icon>
+                  <p class="ig-typography__caption text_1">
+                    2,972 Mins
+                  </p>
+                  <p class="ig-typography__caption text">
+                    at 50 credits/minute rate
+                  </p>
+                </div>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+        </div>
+      </div>
+      <div class="column-layout admin-header-section">
+        <div class="row-layout row-layout_9">
+          <div class="column-layout column-layout_5">
+            <h5 class="content">
+              AI Video Synthesis Providers &amp; Engine Matrix
+            </h5>
+            <p class="ig-typography__body-2 text">
+              Authorized external AI video generation engines, real-time connection status, response latencies, and supported scene synthesis capabilities.
+            </p>
+          </div>
+          <div class="row-layout row-layout_10">
+            <button igxButton="outlined" type="button" (click)="snackbar.toggle()" class="cluster-status">
+              <igx-icon class="icon">
+                network_ping
+              </igx-icon>
+              <span>Health Ping</span>
+            </button>
+            <button igxButton="contained" type="button" (click)="configureAIVideoGenerationProvider.toggle()" class="configure-provider">
+              <igx-icon class="icon_1">
+                add
+              </igx-icon>
+              <span>Add Provider Engine</span>
+            </button>
+          </div>
+        </div>
+        <igx-grid [data]="providerIntegration1Providers" primaryKey="id" [allowFiltering]="true" filterMode="excelStyleFilter" width="100%" class="grid">
+          <igx-column field="id" dataType="string" header="id" [filterable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="providerName" dataType="string" header="providerName" [filterable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="latencyMs" dataType="number" header="latencyMs" [filterable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="successRate" dataType="number" header="successRate" [filterable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="isConnected" dataType="boolean" header="isConnected" [filterable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="lastHealthCheck" dataType="date" header="lastHealthCheck" [filterable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+        </igx-grid>
+      </div>
+      <div class="column-layout admin-header-section">
+        <div class="row-layout row-layout_11">
+          <div class="column-layout column-layout_5">
+            <h5 class="content">
+              Engine Reliability &amp; Latency Benchmarks
+            </h5>
+            <p class="ig-typography__body-2 text">
+              Comparative response latency in milliseconds against completed video generation success rate across active pipelines.
+            </p>
+          </div>
+          <div class="row-layout row-layout_12">
+            <igx-buttongroup class="button-group">
+              <button igxButton (click)="snackbar.toggle()">
+                1 Hour
+              </button>
+              <button igxButton (click)="snackbar.toggle()">
+                24 Hours
+              </button>
+              <button igxButton (click)="snackbar.toggle()">
+                7 Days
+              </button>
+            </igx-buttongroup>
+          </div>
+        </div>
+        <apx-chart [series]="series" [colors]="colors" [chart]="chart" [title]="title" [xaxis]="xaxis" [yaxis]="yaxis" [theme]="theme" [legend]="legend" [markers]="markers" [dataLabels]="dataLabels" class="apex-chart"></apx-chart>
+      </div>
+      <div class="column-layout admin-header-section">
+        <div class="row-layout row-layout_9">
+          <div class="column-layout column-layout_5">
+            <h5 class="content">
+              User Accounts, Tiers &amp; Credit Ledger Audit
+            </h5>
+            <p class="ig-typography__body-2 text">
+              Manage registered creators, verify active subscription packages (Free, Starter, Pro, Premium), review credit balances, and audit generation activity.
+            </p>
+          </div>
+          <div class="row-layout row-layout_10">
+            <button igxButton="contained" type="button" (click)="grantOrAdjustUserCredits.toggle()" class="configure-provider">
+              <igx-icon class="icon_1">
+                paid
+              </igx-icon>
+              <span>Adjust Credits</span>
+            </button>
+            <button igxButton="outlined" type="button" (click)="snackbar.toggle()" class="cluster-status">
+              <igx-icon class="icon">
+                file_download
+              </igx-icon>
+              <span>Export CSV</span>
+            </button>
+          </div>
+        </div>
+        <div class="row-layout row-layout_11">
+          <igx-input-group type="search" class="search-accounts">
+            <igx-prefix>
+              <igx-icon class="icon_9">
+                search
+              </igx-icon>
+            </igx-prefix>
+            <input type="search" [(ngModel)]="value" placeholder="Search by name, email, or user identifier..." igxInput />
+            <label igxLabel>Search Accounts</label>
+          </igx-input-group>
+          <div class="row-layout row-layout_13">
+            <igx-select type="border" placeholder="All Subscription Plans" class="user-input_1">
+              <igx-select-item value="1">
+                All Subscription Plans
+              </igx-select-item>
+              <igx-select-item value="2">
+                Free (200 Credits)
+              </igx-select-item>
+              <igx-select-item value="3">
+                Starter (1,600 Credits)
+              </igx-select-item>
+              <igx-select-item value="4">
+                Pro (3,200 Credits)
+              </igx-select-item>
+              <igx-select-item value="5">
+                Premium (5,000 Credits)
+              </igx-select-item>
+              <label igxLabel>Filter Plan Tier</label>
+            </igx-select>
+            <igx-select type="border" placeholder="All Accounts" class="account-status">
+              <igx-select-item value="1">
+                All Accounts
+              </igx-select-item>
+              <igx-select-item value="2">
+                Active Only
+              </igx-select-item>
+              <igx-select-item value="3">
+                Suspended
+              </igx-select-item>
+              <label igxLabel>Account Status</label>
+            </igx-select>
+            <button igxButton="flat" type="button" (click)="snackbar.toggle()" class="reset">
+              <igx-icon class="icon">
+                refresh
+              </igx-icon>
+              <span>Reset</span>
+            </button>
+          </div>
+        </div>
+        <igx-grid [data]="userAccountDataSourceUsers" primaryKey="id" [allowFiltering]="true" filterMode="excelStyleFilter" width="100%" class="grid_1">
+          <igx-column field="id" dataType="number" header="id" [filterable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="userName" dataType="string" header="userName" [filterable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="email" dataType="string" header="email" [filterable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="subscriptionTier" dataType="string" header="subscriptionTier" [filterable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="creditBalance" dataType="number" header="creditBalance" [filterable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="totalVideosCreated" dataType="number" header="totalVideosCreated" [filterable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="isActive" dataType="boolean" header="isActive" [filterable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+          <igx-column field="joinedDate" dataType="date" header="joinedDate" [filterable]="true" [sortable]="true" [resizable]="true" [selectable]="false"></igx-column>
+        </igx-grid>
+      </div>
+      <igx-dialog [closeOnOutsideSelect]="true" #grantOrAdjustUserCredits class="grant-or-adjust-user-credits">
+        <igx-dialog-title>
+          Grant or Adjust User Credits
+        </igx-dialog-title>
+        <ng-container>
+          <div class="column-layout column-layout_6">
+            <igx-input-group type="border" class="user-input">
+              <igx-prefix>
+                <igx-icon class="icon_9">
+                  person
+                </igx-icon>
+              </igx-prefix>
+              <input type="email" [(ngModel)]="value1" placeholder="e.g. director@cinenova.ai" required="true" igxInput #igxInput="igxInput" />
+              <label igxLabel>Creator Email or Account ID</label>
+              @if (!igxInput.isValid && igxInput.nativeElement.validity.valueMissing) {
+                <igx-hint>This field is required</igx-hint>
+              }
+            </igx-input-group>
+            <igx-select type="border" required="true" class="user-input">
+              <igx-select-item value="1">
+                Grant Promotional / Support Credits (+)
+              </igx-select-item>
+              <igx-select-item value="2">
+                Refund Failed Scene Generation (+)
+              </igx-select-item>
+              <igx-select-item value="3">
+                Manual Administrative Deduction (-)
+              </igx-select-item>
+              <igx-select-item value="4">
+                Reset to Subscription Monthly Allowance
+              </igx-select-item>
+              <label igxLabel>Adjustment Operation</label>
+            </igx-select>
+            <igx-input-group type="border" class="user-input">
+              <igx-prefix>
+                <igx-icon class="icon_3">
+                  toll
+                </igx-icon>
+              </igx-prefix>
+              <input type="number" [ngModel]="value2" placeholder="e.g. 500" required="true" igxInput (ngModelChange)="value2 = stringToNumber($event)" #igxInput1="igxInput" />
+              <label igxLabel>Credit Quantity</label>
+              @if (!igxInput1.isValid && igxInput1.nativeElement.validity.valueMissing) {
+                <igx-hint>This field is required</igx-hint>
+              }
+            </igx-input-group>
+            <igx-select type="border" class="user-input">
+              <igx-select-item value="1">
+                Retain Current User Plan
+              </igx-select-item>
+              <igx-select-item value="2">
+                Upgrade to Starter (₹199 / 1,600 Credits)
+              </igx-select-item>
+              <igx-select-item value="3">
+                Upgrade to Pro (₹299 / 3,200 Credits)
+              </igx-select-item>
+              <igx-select-item value="4">
+                Upgrade to Premium (₹599 / 5,000 Credits)
+              </igx-select-item>
+              <label igxLabel>Subscription Plan Tier Allocation</label>
+            </igx-select>
+            <igx-input-group type="border" class="user-input">
+              <label igxLabel>Audit Reason Code &amp; Justification</label>
+              <textarea placeholder="Provide recorded justification for audit trail (e.g., Compensated for GPU timeout during 4K cinematic multi-scene render job #84102)." required="true" igxInput></textarea>
+            </igx-input-group>
+          </div>
+        </ng-container>
+        <igx-dialog-actions>
+          <button igxButton="outlined" type="button" (click)="grantOrAdjustUserCredits.toggle()" class="cancel">
+            Cancel
+          </button>
+          <button igxButton="contained" type="button" (click)="grantOrAdjustUserCredits.toggle()" class="apply-adjustment">
+            <igx-icon class="icon_1">
+              verified
+            </igx-icon>
+            <span>Apply Adjustment</span>
+          </button>
+        </igx-dialog-actions>
+      </igx-dialog>
+      <igx-dialog [closeOnOutsideSelect]="true" #configureAIVideoGenerationProvider class="grant-or-adjust-user-credits">
+        <igx-dialog-title>
+          Configure AI Video Generation Provider
+        </igx-dialog-title>
+        <ng-container>
+          <div class="column-layout column-layout_6">
+            <igx-input-group type="border" class="user-input">
+              <igx-prefix>
+                <igx-icon class="icon_3">
+                  smart_toy
+                </igx-icon>
+              </igx-prefix>
+              <input type="text" [(ngModel)]="value3" placeholder="e.g. CINENOVA UltraSora Cluster" required="true" igxInput #igxInput2="igxInput" />
+              <label igxLabel>Engine Provider Name</label>
+              @if (!igxInput2.isValid && igxInput2.nativeElement.validity.valueMissing) {
+                <igx-hint>This field is required</igx-hint>
+              }
+            </igx-input-group>
+            <igx-input-group type="border" class="user-input">
+              <igx-prefix>
+                <igx-icon class="icon_9">
+                  link
+                </igx-icon>
+              </igx-prefix>
+              <input type="text" [(ngModel)]="value4" placeholder="https://api.cluster.cinenova.ai/v2/video/synthesize" required="true" igxInput #igxInput3="igxInput" />
+              <label igxLabel>Inference Gateway API URL</label>
+              @if (!igxInput3.isValid && igxInput3.nativeElement.validity.valueMissing) {
+                <igx-hint>This field is required</igx-hint>
+              }
+            </igx-input-group>
+            <igx-input-group type="border" class="user-input">
+              <igx-prefix>
+                <igx-icon class="icon_10">
+                  vpn_key
+                </igx-icon>
+              </igx-prefix>
+              <input type="password" [(ngModel)]="value5" placeholder="cn_sec_live_••••••••••••••••••••" required="true" igxInput #igxInput4="igxInput" />
+              <label igxLabel>Server-Side Secret API Key</label>
+              @if (!igxInput4.isValid && igxInput4.nativeElement.validity.valueMissing) {
+                <igx-hint>This field is required</igx-hint>
+              }
+            </igx-input-group>
+            <igx-select type="border" required="true" class="user-input">
+              <igx-select-item value="1">
+                Text to Video (Storyboard &amp; Audio Sync)
+              </igx-select-item>
+              <igx-select-item value="2">
+                Image to Video (Motion &amp; Camera Control)
+              </igx-select-item>
+              <igx-select-item value="3">
+                Cinematic &amp; Realistic Ultra 4K Engine
+              </igx-select-item>
+              <igx-select-item value="4">
+                3D Animation, Cartoon &amp; Anime Synthesis
+              </igx-select-item>
+              <igx-select-item value="5">
+                Long-Form Multi-Scene Sequence Stitcher
+              </igx-select-item>
+              <label igxLabel>Primary Video Synthesis Pipeline</label>
+            </igx-select>
+            <div class="row-layout row-layout_14">
+              <igx-input-group type="border" class="user-input_1">
+                <input type="number" [ngModel]="value6" placeholder="32" igxInput (ngModelChange)="value6 = stringToNumber($event)" />
+                <label igxLabel>Max Concurrent GPU Jobs</label>
+              </igx-input-group>
+              <igx-switch [(ngModel)]="checked" class="enable-live-routing">
+                Enable Live Routing
+              </igx-switch>
+            </div>
+          </div>
+        </ng-container>
+        <igx-dialog-actions>
+          <button igxButton="outlined" type="button" (click)="configureAIVideoGenerationProvider.toggle()" class="cancel">
+            Cancel
+          </button>
+          <button igxButton="outlined" type="button" (click)="snackbar.toggle()" class="verify-handshake">
+            <igx-icon class="icon">
+              network_check
+            </igx-icon>
+            <span>Verify Handshake</span>
+          </button>
+          <button igxButton="contained" type="button" (click)="configureAIVideoGenerationProvider.toggle()" class="apply-adjustment">
+            <igx-icon class="icon_1">
+              cloud_done
+            </igx-icon>
+            <span>Save Integration</span>
+          </button>
+        </igx-dialog-actions>
+      </igx-dialog>
+      <igx-snackbar actionText="View Log" (clicked)="snackbar.toggle()" #snackbar class="snackbar">
+        Provider connection verified successfully. Latency benchmark recorded.
+      </igx-snackbar>
+    </div>
+  </div>
+</div>

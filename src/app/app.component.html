@@ -1,0 +1,35 @@
+<igx-navbar class="top-nav-bar">
+  <igx-navbar-action>
+    <button igxIconButton="flat" [igxToggleAction]="mainNavDrawer" class="btn-menu-toggle">
+      <igx-icon class="icon">
+        menu
+      </igx-icon>
+    </button>
+  </igx-navbar-action>
+  <igx-navbar-title class="navbar-content">
+    <h6 class="h6">
+      CINENOVA AI
+    </h6>
+  </igx-navbar-title>
+</igx-navbar>
+<div class="row-layout shell-body-row">
+  <igx-nav-drawer [isOpen]="true" [pin]="true" width="280px" #mainNavDrawer class="main-nav-drawer">
+    <ng-template igxDrawer>
+      <div igxDrawerItem [active]="isActive(`/video-studio`)" [routerLink]="[`/video-studio`]">
+        <span>Video Studio</span>
+      </div>
+      <div igxDrawerItem [active]="isActive(`/my-videos`)" [routerLink]="[`/my-videos`]">
+        <span>My Videos</span>
+      </div>
+      <div igxDrawerItem [active]="isActive(`/plans-credits`)" [routerLink]="[`/plans-credits`]">
+        <span>Plans &amp; Credits</span>
+      </div>
+      <div igxDrawerItem [active]="isActive(`/admin-console`)" [routerLink]="[`/admin-console`]">
+        <span>Admin Console</span>
+      </div>
+    </ng-template>
+  </igx-nav-drawer>
+  <div class="main-view-container">
+    <router-outlet></router-outlet>
+  </div>
+</div>
